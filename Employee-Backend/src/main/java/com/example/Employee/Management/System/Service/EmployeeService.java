@@ -19,6 +19,10 @@ public class EmployeeService {
         employeeRepository.save(employee);
         return "Employee add Successfully";
     }
+    // find all employee by age
+    public List<Employee> getEmployeeByRange(int min_age , int max_age){
+        return employeeRepository.findByAgeBetween(min_age ,max_age);
+    }
 
     // find All employee
     public List<Employee> findAllEmployee(){

@@ -25,7 +25,7 @@ const EmployeeList = () => {
   return (
     <div style={{ padding: "40px", fontFamily: "Arial" }}>
       <h1 style={{ textAlign: "center" }}>
-        👨‍💼 Employee Management System
+        👨‍💼 Employee Database Management System
       </h1>
 
       <h3>Total Employees: {employees.length}</h3>

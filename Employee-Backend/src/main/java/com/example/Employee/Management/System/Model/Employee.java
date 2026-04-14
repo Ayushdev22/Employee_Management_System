@@ -24,6 +24,17 @@ public class Employee {
     @Column(name="Mob_No" ,nullable=false)
     private String mob ;
 
+    @Column(name="age-no" ,nullable = false)
+    private int age;
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
     public int getId() {
         return id;
     }

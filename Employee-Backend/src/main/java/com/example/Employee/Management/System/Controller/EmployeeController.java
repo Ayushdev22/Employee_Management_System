@@ -41,5 +41,10 @@ public class EmployeeController {
        String response = employeeService.updateEmployee(id ,newEmployee);
        return response;
    }
+   @GetMapping("/age")
+    public List<Employee> findByAges(@RequestParam int minAge ,@RequestParam int maxAge){
+       return employeeService.getEmployeeByRange(minAge ,maxAge);
+   }
+
 
 }
